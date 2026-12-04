@@ -1,0 +1,14 @@
+{
+  "name": "envoy-listener-filter-chain-validator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "离线推演 Envoy listener filter chain 命中、协议解析与失败恢复，不连接任何真实代理",
+  "type": "module",
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/demo.js"
+  }
+}
